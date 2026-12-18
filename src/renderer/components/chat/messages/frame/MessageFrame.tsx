@@ -341,6 +341,7 @@ const MessageItemContent: FC<Omit<Props, 'messageParts'>> = ({
           onStartEditing={canStartEditing ? handleStartEditing : undefined}
           onMenuOpenChange={setIsMessageMenuOpen}
           onSelectContext={onSelectContext}
+          showTime={isHeaderHidden}
         />
       </HorizontalScrollContainer>
       <SiblingNavigator messageId={message.id} />
